@@ -1,0 +1,21 @@
+{
+  "name": "admissions-ai-detector",
+  "version": "2.0.0",
+  "description": "Admissions-grade AI essay detector with granular span attribution, honest calibrated accuracy, and ESL bias mitigation.",
+  "scripts": {
+    "dev": "python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000 --reload",
+    "start": "python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000",
+    "test": "python -m pytest tests/ -v",
+    "benchmark": "python tests/run_benchmarks.py"
+  },
+  "keywords": [
+    "ai-detector",
+    "admissions",
+    "nlp",
+    "burstiness",
+    "gltr",
+    "stylometrics"
+  ],
+  "author": "Callus Challenge",
+  "license": "MIT"
+}
